@@ -59,5 +59,10 @@ Output: Fraud Detected ❌
 ---
 
 ## Author
+Rakesh V  
+Computer Science Undergraduate  
 
-Rakesh V
+Interested in Artificial Intelligence, Machine Learning, and Financial Risk Analysis.  
+Developing practical ML-based solutions for real-world problem solving.
+
+GitHub: https://github.com/RakeshV-official
